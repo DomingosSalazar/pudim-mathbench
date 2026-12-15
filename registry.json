@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Pudim MathBench",
+  "updated": "2026-12-15",
+  "problems": [
+    {
+      "id": "PMB-001",
+      "number": 1,
+      "version": "1.0.0",
+      "title": "An integer iteration",
+      "statement_path": "problems/PMB-001/statement.md",
+      "metadata_path": "problems/PMB-001/metadata.json",
+      "statement_sha256": "47a4ae1a30ab05ad8fdd749a31906ee2fc8c3eabf54f0ae3210f503e8332559d",
+      "problem_status": "candidate"
+    }
+  ]
+}

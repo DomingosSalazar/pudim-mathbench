@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "PMB-001",
+  "number": 1,
+  "version": "1.0.0",
+  "title": "An integer iteration",
+  "created": "2026-12-15",
+  "task": "prove",
+  "domain": "integer dynamics",
+  "problem_status": "candidate",
+  "reference_argument_retained": true,
+  "independent_validation_complete": false,
+  "kernel_checked": false,
+  "formalization_status": "not_formalized",
+  "statement_path": "problems/PMB-001/statement.md",
+  "statement_sha256": "47a4ae1a30ab05ad8fdd749a31906ee2fc8c3eabf54f0ae3210f503e8332559d"
+}

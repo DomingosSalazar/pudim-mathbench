@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pudim MathBench problem metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "number",
+    "version",
+    "title",
+    "created",
+    "task",
+    "domain",
+    "problem_status",
+    "reference_argument_retained",
+    "independent_validation_complete",
+    "kernel_checked",
+    "formalization_status",
+    "statement_path",
+    "statement_sha256"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^PMB-[0-9]{3,}$"
+    },
+    "number": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created": {
+      "type": "string",
+      "format": "date"
+    },
+    "task": {
+      "enum": [
+        "prove",
+        "construct",
+        "compute"
+      ]
+    },
+    "domain": {
+      "type": "string"
+    },
+    "problem_status": {
+      "enum": [
+        "candidate",
+        "reviewed",
+        "kernel_checked",
+        "withdrawn"
+      ]
+    },
+    "reference_argument_retained": {
+      "type": "boolean"
+    },
+    "independent_validation_complete": {
+      "type": "boolean"
+    },
+    "kernel_checked": {
+      "type": "boolean"
+    },
+    "formalization_status": {
+      "enum": [
+        "not_formalized",
+        "statement_formalized",
+        "proof_formalized"
+      ]
+    },
+    "statement_path": {
+      "type": "string"
+    },
+    "statement_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    }
+  }
+}
